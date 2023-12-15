@@ -162,3 +162,7 @@ func run(w *app.Window) error {
 	}
 }
 ```
+
+## Build
+
+Use default `go build` command.
