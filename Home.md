@@ -18,9 +18,9 @@ We’ll use `myui` as our module name, however, it’s recommended to use a repo
 
 ## Creating the program
 
-Let`s create main.go with the following code:
+Let`s create main.go with the following code in main():
 
-Imports:
+### Imports
 
 ```go
 package main
@@ -35,12 +35,7 @@ import (
 ```
 
 
-Main function:
-```go
-func main() {
-```
-
-Create window and theme:
+### Create window and theme
 
 ```go
 	w := app.NewWindow(
@@ -53,7 +48,7 @@ Create window and theme:
 
 Window and theme is from gioui (see: [window](https://gioui.org/doc/architecture/window), [theme](https://gioui.org/doc/architecture/theme)). I`m going to write documentation about parameters for it.
 
-Create justui object:
+### Create justui object
 
 ```go 
 	u := justui.NewUI(w, t, func(gtx layout.Context) {
@@ -69,7 +64,7 @@ NewUI takes the following arguments:
 
 `window` and `theme` from previous step. layoutFunc executing in gioui loop after `case system.FrameEvent`.
 
-Run:
+### Run
 
 ```go
 	u.Run(true)
@@ -80,11 +75,6 @@ Run takes the following arguments:
 `isMain bool`
 
 If `isMain`, then the entire program shuts down when the window is destroyed, else the window simply closes.
-
-Close main():
-```go
-}
-```
 
 Let’s then update all the dependencies with:
 
