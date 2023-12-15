@@ -18,7 +18,7 @@ We’ll use `myui` as our module name, however, it’s recommended to use a repo
 
 ## Creating the program
 
-Let’s create main.go with the following code:
+Let`s create main.go with the following code:
 
 Imports:
 
@@ -31,7 +31,8 @@ import (
 	"gioui.org/unit"
 	"gioui.org/widget/material"
 	"github.com/justsoftwares/justui"
-)```
+)
+```
 
 
 Main function:
