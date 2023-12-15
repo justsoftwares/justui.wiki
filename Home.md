@@ -4,6 +4,16 @@
 
 See [gioui installation guide](https://gioui.org/doc/install)
 
+### Problem with `go-text/typesetting`
+
+Now with the latest version of gioui (v0.4.1) I have error with latest version of `github.com/go-text/typesetting` (v0.0.0-20231214135816-4b4ad9cda3a4)
+
+If you have errors like me, in go.mod replace:
+
+`github.com/go-text/typesetting {any version}` on `github.com/go-text/typesetting v0.0.0-20230803102845-24e03d8b5372`
+
+And `go mod tidy`
+
 # Hello, World
 
 ## Creating a new package
