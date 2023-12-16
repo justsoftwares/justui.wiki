@@ -37,7 +37,32 @@ func main() {
 
 # Explorer
 
+## Variables
 
+```go
+var exp *explorer.Explorer
+	exp = explorer.NewExplorer(t, func(_ layout.Context, _ event.Event) {
+		log.Println(exp.Files)
+	})
+	showExpBtn := &widget.Clickable{}
+```
+
+## Layout
+
+```go
+			layout.Rigid(material.Button(t, showExpBtn, "Select Files").Layout),
+```
+
+## Events
+
+```go
+	u.AddFrameEventHandlers(justui.EventHandler{
+		Event: showExpBtn.Clicked,
+		Handler: func(gtx layout.Context, e event.Event) {
+			exp.Run()
+		},
+	})
+```
 
 # Form
 
